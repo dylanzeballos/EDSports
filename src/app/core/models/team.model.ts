@@ -1,0 +1,60 @@
+export interface Team {
+  idTeam: string;
+  idSoccerXML?: string | null;
+  idAPIfootball?: string | null;
+  intLoved?: string | null;
+  strTeam: string;
+  strTeamShort?: string | null;
+  strAlternate?: string;
+  intFormedYear?: string;
+  strSport: string;
+  strLeague: string;
+  idLeague: string;
+  strDivision?: string | null;
+  strManager?: string;
+  strStadium?: string;
+  strKeywords?: string;
+  strRSS?: string;
+  strStadiumThumb?: string;
+  strStadiumDescription?: string;
+  strStadiumLocation?: string;
+  intStadiumCapacity?: string;
+  strWebsite?: string;
+  strFacebook?: string;
+  strTwitter?: string;
+  strInstagram?: string;
+  strDescriptionEN?: string;
+  strDescriptionDE?: string;
+  strDescriptionFR?: string;
+  strDescriptionCN?: string;
+  strDescriptionIT?: string;
+  strDescriptionJP?: string;
+  strDescriptionRU?: string;
+  strDescriptionES?: string;
+  strDescriptionPT?: string;
+  strDescriptionSE?: string;
+  strDescriptionNL?: string;
+  strDescriptionHU?: string;
+  strDescriptionNO?: string;
+  strDescriptionIL?: string;
+  strDescriptionPL?: string;
+  strGender?: string;
+  strCountry: string;
+  strTeamBadge?: string;
+  strTeamJersey?: string;
+  strTeamLogo?: string;
+  strTeamFanart1?: string;
+  strTeamFanart2?: string;
+  strTeamFanart3?: string;
+  strTeamFanart4?: string;
+  strTeamBanner?: string;
+  strYoutube?: string;
+  strLocked: string;
+  strColour1?: string;
+  strColour2?: string;
+  strColour3?: string;
+}
+
+export interface TeamsResponse {
+  teams: Team[] | null;
+}
